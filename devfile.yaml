@@ -69,7 +69,7 @@ components:
       targetPort: 4096
 - name: postgres
   container:
-    image: image-registry.openshift-image-registry.svc:5000/imported-images/postgresql-15-c9s:c9s
+    image: image-registry.openshift-image-registry.svc:5000/openshift/postgresql:15-el9
     cpuRequest: 10m
     cpuLimit: 500m
     memoryRequest: 128M
